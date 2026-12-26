@@ -17,7 +17,7 @@
 :root{color-scheme:light dark;--bg:light-dark(#fff,#0c1430);--ink:light-dark(#14204a,#eef2ff);--soft:light-dark(#53608a,#aab6dc);--line:light-dark(#d5dcf0,#2a3769);--field:light-dark(#f1f4fc,#172250);--blue:#1b3f9c;--act:light-dark(#1b3f9c,#9db8ff);--red:light-dark(#d3202f,#ff7a80)}
 *{box-sizing:border-box;min-width:0}
 [hidden]{display:none!important}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 Rubik,system-ui,sans-serif;overflow-x:clip;padding-bottom:calc(110px + env(safe-area-inset-bottom,0px));-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 Rubik,system-ui,sans-serif;overflow-x:clip;padding-bottom:calc(40px + env(safe-area-inset-bottom,0px));-webkit-text-size-adjust:100%}
 h1,h2,h3,p{margin:0;text-wrap:balance;overflow-wrap:anywhere}
 h1{font-size:34px;line-height:1.05;font-weight:700}h2{font-size:22px;line-height:1.2}
 button,input{font:inherit;color:inherit}
@@ -85,16 +85,9 @@ header h1{background:var(--blue);padding:4px 12px 6px 0;margin-bottom:18px;width
 #rs :checked~i{background:var(--field);border-color:var(--line);color:var(--soft)}
 #rs :checked~span{color:var(--soft);text-decoration:line-through}
 #rs :focus-visible~i{outline:3px solid #f5a800;outline-offset:2px}
-#buy{margin-bottom:22px;width:100%}
 #rn{white-space:pre-wrap;background:var(--field);padding:14px;border-radius:12px;margin:8px 0 20px;text-wrap:wrap}
 
-/* nákup, navigace */
-#shop li{display:flex;align-items:center;border-bottom:1px solid var(--line)}#shop label{flex:1;border:0}
-#add{display:flex;gap:10px;margin:18px 0}#add button{flex:none}
-nav{position:fixed;inset:auto 0 0;background:var(--bg);border-top:1.5px solid var(--line);padding:8px 16px calc(10px + env(safe-area-inset-bottom,0px));z-index:2}
-nav div{max-width:480px;margin:auto;display:grid;grid-template-columns:1fr 1fr;gap:8px}
-nav button{padding:0 6px;min-height:48px}nav [aria-current=page]{background:var(--field);color:var(--act)}
-#toast{position:fixed;left:16px;right:16px;bottom:calc(88px + env(safe-area-inset-bottom,0px));max-width:480px;margin:auto;background:#14204a;color:#fff;border:1px solid #6d80bd;border-radius:14px;padding:8px 8px 8px 16px;display:flex;justify-content:space-between;align-items:center;gap:10px;min-height:52px;z-index:3}#toast button{color:#ffd05a}
+#toast{position:fixed;left:16px;right:16px;bottom:calc(20px + env(safe-area-inset-bottom,0px));max-width:480px;margin:auto;background:#14204a;color:#fff;border:1px solid #6d80bd;border-radius:14px;padding:8px 8px 8px 16px;display:flex;align-items:center;min-height:52px;z-index:3}
 </style>
 </head>
 <body>
@@ -120,19 +113,12 @@ nav button{padding:0 6px;min-height:48px}nav [aria-current=page]{background:var(
 <div id="mach"><h2>Nastavení pekárny</h2><dl id="ms" class="facts"></dl></div>
 <div id="por" class="row"><span id="pl">Porce</span><div class="row"><button id="minus" aria-label="Méně">−</button><span id="pn" aria-live="polite"></span><button id="plus" aria-label="Více">+</button></div></div>
 <div class="head"><h2>Suroviny</h2><button data-clear="i" hidden>Zrušit odškrtnutí</button></div><ul id="ri" class="ticks"></ul>
-<button class="main" id="buy">Přidat suroviny na nákup</button>
 <div class="head"><h2>Postup</h2><button data-clear="s" hidden>Začít znovu</button></div><ol id="rs" class="ticks"></ol>
 <div id="nbox"><h2>Poznámka</h2><p id="rn"></p></div>
 <p id="src" class="note"></p>
 </div></section>
 
-<section id="v-shop" hidden><div class="wrap"><h1>Nákupní seznam</h1>
-<form id="add"><input id="item" aria-label="Co koupit" placeholder="Co koupit" maxlength="200" autocomplete="off"><button class="main">Přidat</button></form>
-<p id="se" class="note">Seznam je prázdný. Suroviny sem přidáte i jedním klepnutím z receptu.</p>
-<ul id="shop" class="ticks"></ul><button class="quiet" id="clear" hidden>Odebrat koupené</button></div></section>
-
-<nav aria-label="Hlavní"><div><button data-go="" id="n-list">Recepty</button><button data-go="nakup" id="n-shop">Nákup</button></div></nav>
-<div id="toast" role="status" hidden><span></span><button hidden>Vrátit</button></div>
+<div id="toast" role="status" hidden><span></span></div>
 
 <script>
 {
@@ -156,17 +142,13 @@ const ap=n=>`<svg class="ap" viewBox="0 0 32 32" role="img" aria-label="${esc(n)
 const cat=n=>CATS.find(c=>c[0]===n)||CATS[6];
 
 /* úložiště v telefonu */
-const FAV='kucharka.oblibene',SHOP='kucharka.nakup',TICK='kucharka.odskrtnute';
+const FAV='kucharka.oblibene',TICK='kucharka.odskrtnute';
 const read=k=>{try{return arr(JSON.parse(localStorage.getItem(k)))}catch(e){return []}};
 function store(k,v){try{localStorage.setItem(k,JSON.stringify(v));return true}catch(e){console.error(e);toast('Neuložilo se. Telefon nedovolil ukládání.');return false}}
-let recs=[],raw='',favs=read(FAV),items=read(SHOP),loaded=false,filter='Vše',cur=null,por=0,ticks={},fT=[],fI=[],undo=null,tt;
+let recs=[],raw='',favs=read(FAV),loaded=false,filter='Vše',cur=null,por=0,ticks={},fT=[],fI=[],tt;
 try{ticks=JSON.parse(localStorage.getItem(TICK))||{}}catch(e){}
 const isFav=r=>favs.includes(r.id);
-const saveShop=v=>{if(!store(SHOP,v))return false;items=v;drawShop();return true};
-const nid=()=>'i'+Date.now().toString(36)+Math.random().toString(36).slice(2,7);
-
-function toast(t,fn){const b=$('toast');b.firstElementChild.textContent=t;undo=fn||null;b.lastElementChild.hidden=!fn;b.hidden=false;clearTimeout(tt);tt=setTimeout(()=>b.hidden=true,fn?8000:4000)}
-$('toast').lastElementChild.onclick=()=>{const f=undo;$('toast').hidden=true;f&&f()};
+function toast(t){$('toast').firstElementChild.textContent=t;$('toast').hidden=false;clearTimeout(tt);tt=setTimeout(()=>$('toast').hidden=true,4000)}
 
 /* množství */
 const FR={'½':.5,'¼':.25,'¾':.75,'⅓':1/3,'⅔':2/3};
@@ -239,8 +221,6 @@ function drawRec(){
   $('ri').innerHTML=groups(r).map(g=>(g.group?`<li><h3>${esc(g.group)}</h3></li>`:'')+arr(g.items).map(x=>`<li><label><input type="checkbox" data-k="i${i}" ${t['i'+i++]?'checked':''}><span>${esc(scale(String(x),k))}</span></label></li>`).join('')).join('')||none;
   $('rs').innerHTML=st.map((x,i)=>`<li><label${i===now?' class="now"':''}><input type="checkbox" data-k="s${i}" ${t['s'+i]?'checked':''}><i aria-hidden="true">${t['s'+i]?'✓':i+1}</i><span>${esc(x)}</span></label></li>`).join('')||none;
   for(const b of document.querySelectorAll('[data-clear]'))b.hidden=!Object.keys(t).some(x=>x[0]===b.dataset.clear);
-  const left=ings(r).filter((x,i)=>!t['i'+i]).length;
-  $('buy').hidden=!left;$('buy').textContent=left<ings(r).length?'Přidat zbylé suroviny na nákup':'Přidat suroviny na nákup';
   $('nbox').hidden=!r.note;$('rn').textContent=r.note||'';
 }
 $('v-recipe').onchange=e=>{const k=e.target.dataset.k;if(!k)return;if(e.target.checked)ticks[cur][k]=1;else delete ticks[cur][k];store(TICK,ticks);drawRec();$('v-recipe').querySelector(`[data-k=${k}]`).focus({preventScroll:true})};
@@ -248,36 +228,17 @@ for(const b of document.querySelectorAll('[data-clear]'))b.onclick=()=>{const t=
 $('minus').onclick=()=>{if(por>1){por--;drawRec()}};
 $('plus').onclick=()=>{if(por<99){por++;drawRec()}};
 $('fav').onclick=()=>{const r=rec();if(!r)return;const v=isFav(r)?favs.filter(x=>x!==r.id):[...favs,r.id];if(store(FAV,v)){favs=v;drawRec()}};
-$('buy').onclick=()=>{const r=rec();if(!r)return;
-  const k=por/base(r),at=Date.now(),t=ticks[cur]||{},add=ings(r).filter((x,i)=>!t['i'+i]).map((x,n)=>({id:nid(),text:scale(String(x),k),done:false,at:at+n})),ids=add.map(x=>x.id);
-  if(saveShop([...items,...add]))toast('Suroviny jsou na nákupním seznamu.',()=>saveShop(items.filter(x=>!ids.includes(x.id))))};
-
-/* nákup */
-function drawShop(){
-  const s=[...items].sort((a,b)=>(!!a.done-!!b.done)||a.at-b.at),n=s.filter(x=>!x.done).length;
-  $('shop').innerHTML=s.map(x=>`<li><label><input type="checkbox" data-id="${esc(x.id)}" ${x.done?'checked':''}><span>${esc(x.text)}</span></label></li>`).join('');
-  $('se').hidden=s.length>0;$('clear').hidden=n===s.length;
-  $('n-shop').textContent=n?`Nákup (${n})`:'Nákup';
-}
-$('shop').onchange=e=>{const b=e.target;if(!saveShop(items.map(x=>x.id===b.dataset.id?{...x,done:b.checked}:x)))b.checked=!b.checked};
-$('add').onsubmit=e=>{e.preventDefault();const t=$('item').value.trim();if(!t)return;
-  if(saveShop([...items,{id:nid(),text:t,done:false,at:Date.now()}])){$('item').value='';$('item').focus()}};
-$('clear').onclick=()=>{const d=items.filter(x=>x.done);
-  if(saveShop(items.filter(x=>!x.done)))toast('Koupené položky jsou pryč.',()=>saveShop([...items,...d]))};
-
 /* navigace */
 function go(h){if(location.hash.slice(1)===h)route();else location.hash=h}
 function route(){
-  const h=location.hash.slice(1),v=h==='nakup'?'shop':h.startsWith('r-')?'recipe':'list';
-  for(const x of ['list','recipe','shop'])$('v-'+x).hidden=x!==v;
-  for(const x of ['list','shop'])$('n-'+x).toggleAttribute('aria-current',false);
-  if(v!=='recipe')$('n-'+v).setAttribute('aria-current','page');
+  const h=location.hash.slice(1),v=h.startsWith('r-')?'recipe':'list';
+  for(const x of ['list','recipe'])$('v-'+x).hidden=x!==v;
   if(v==='recipe'){if(cur!==h){cur=h;por=0}const r=rec();if(r&&!por)por=base(r);drawRec()}
   if(v==='list')drawList();
 }
 addEventListener('hashchange',()=>{route();scrollTo(0,0)});
 document.addEventListener('click',e=>{const b=e.target.closest('[data-go]');if(b)go(b.dataset.go)});
-addEventListener('storage',()=>{favs=read(FAV);items=read(SHOP);drawShop();route()});
+addEventListener('storage',()=>{favs=read(FAV);route()});
 
 /* recepty ze souboru; po návratu do appky se zkontrolují znovu */
 async function load(){
@@ -290,7 +251,7 @@ async function load(){
   }catch(e){console.error(e);if(!loaded)$('msg').textContent='Recepty se nepodařilo načíst. Zkontrolujte připojení a otevřete kuchařku znovu.'}
 }
 document.addEventListener('visibilitychange',()=>{if(!document.hidden)load()});
-drawShop();route();load();
+route();load();
 }
 </script>
 </body>

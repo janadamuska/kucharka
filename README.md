@@ -1,7 +1,7 @@
 # Naše kuchařka
 
 Webová kuchařka na GitHub Pages. Recepty jsou v `recepty.json`, stránka je celá v `index.html`.
-Oblíbené a nákupní seznam se ukládají jen v telefonu.
+Oblíbené a odškrtnuté položky se ukládají jen v telefonu.
 
 ## Jak zapsat recept
 
