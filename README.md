@@ -28,7 +28,7 @@ Oblíbené a odškrtnuté položky se ukládají jen v telefonu.
 
 - `id` začíná `r-`, je jedinečné a později se nemění, protože na něm závisí oblíbené.
 - `category`: Hlavní jídla, Polévky, Přílohy, Saláty, Pečivo, Dezerty nebo Ostatní.
-- `tools`: spotřebiče s ikonkou, zatím Domácí pekárna, Trouba a Robot. Nový spotřebič potřebuje ikonku v `TOOLS` v `index.html`.
+- `tools`: spotřebiče s ikonkou, zatím Domácí pekárna, Trouba, Horkovzdušná fritéza a Robot. Nový spotřebič potřebuje ikonku v `TOOLS` v `index.html`.
 - `machine`: jen u receptů pro pekárnu.
 - `tags`: suroviny pro filtr, v 1. pádě a pokaždé stejně napsané. Sůl, cukr a vodu vynechat.
 - `portions` vynechat, když je recept neuvádí. Appka pak násobí celý recept. `portionsLabel` je popisek místo „Porce“.

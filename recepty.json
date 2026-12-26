@@ -537,5 +537,31 @@
    "Nechte vychladnout a teprve potom krájejte."
   ],
   "url": "https://www.vareni.cz/recepty/babiccin-jablecny-mrizkovy-kolac/"
+ },
+ {
+  "id": "r-domaci-hranolky",
+  "title": "Domácí hranolky",
+  "category": "Přílohy",
+  "tools": [
+   "Horkovzdušná fritéza"
+  ],
+  "cook": "15 minut",
+  "tags": [
+   "brambory",
+   "olivový olej"
+  ],
+  "ingredients": [
+   "0,5 kg brambor",
+   "1 až 2 lžíce olivového oleje"
+  ],
+  "steps": [
+   "Brambory oloupejte a nakrájejte na stejně velké hranolky.",
+   "Důkladně je omyjte a osušte papírovou utěrkou.",
+   "V misce je promíchejte s olejem, aby se všechny obalily.",
+   "Nechte je přes sítko okapat.",
+   "Vložte je do fritovací nádoby a zapněte program Hranolky: 200 °C, 15 minut.",
+   "Během přípravy je promíchejte."
+  ],
+  "note": "Když nejsou křupavé, pár minut přidejte. Větší množství potřebuje delší čas."
  }
 ]
