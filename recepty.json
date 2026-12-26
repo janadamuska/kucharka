@@ -1,0 +1,541 @@
+[
+ {
+  "id": "r-chleba-obycejny-svetly",
+  "title": "Chleba obyčejný světlý",
+  "category": "Pečivo",
+  "tools": [
+   "Domácí pekárna"
+  ],
+  "time": "120 minut",
+  "machine": {
+   "program": "1",
+   "crust": "nejtmavší",
+   "size": "1000 g"
+  },
+  "tags": [
+   "žitná mouka",
+   "hladká mouka",
+   "polohrubá mouka",
+   "droždí",
+   "ocet",
+   "kmín",
+   "semínka"
+  ],
+  "ingredients": [
+   {
+    "group": "Těsto",
+    "items": [
+     "400 ml vody",
+     "1 lžička octa",
+     "250 g hladké mouky",
+     "100 g polohrubé mouky",
+     "150 g žitné mouky",
+     "2 lžičky soli",
+     "1/2 balíčku sušeného droždí"
+    ]
+   },
+   {
+    "group": "Podle chuti",
+    "items": [
+     "kmín",
+     "slunečnicová semínka",
+     "chlebové koření"
+    ]
+   }
+  ],
+  "steps": [
+   "Do pekárny nalijte vodu a ocet a přidejte všechny mouky.",
+   "Přidejte sůl, kmín, droždí a případně chlebové koření.",
+   "Zapněte program 1, nejtmavší kůrku a velikost 1000 g.",
+   "Slunečnicová semínka můžete přidat po zvukovém signálu."
+  ],
+  "note": "Nastavení pekárny je naše. Původní recept používá program Sprint, a proto uvádí 120 minut.",
+  "url": "https://www.vareni.cz/recepty/zitno-psenicny-chleb-z-domaci-pekarny/"
+ },
+ {
+  "id": "r-mazanec",
+  "title": "Mazanec",
+  "category": "Pečivo",
+  "tools": [
+   "Domácí pekárna"
+  ],
+  "machine": {
+   "program": "1",
+   "crust": "střední",
+   "size": "1250 g"
+  },
+  "tags": [
+   "polohrubá mouka",
+   "mléko",
+   "máslo",
+   "droždí",
+   "rozinky",
+   "mandle"
+  ],
+  "ingredients": [
+   {
+    "group": "Těsto",
+    "items": [
+     "500 g polohrubé mouky",
+     "275 ml vlažného mléka",
+     "100 g rozpuštěného tuku (Hera nebo jiné pekařské máslo)",
+     "10 g droždí",
+     "3 lžíce cukru",
+     "2 lžíce vanilkového cukru",
+     "1 lžička soli",
+     "špetka muškátového oříšku"
+    ]
+   },
+   {
+    "group": "Podle chuti",
+    "items": [
+     "rozinky",
+     "mandle",
+     "kandované ovoce"
+    ]
+   }
+  ],
+  "steps": [
+   "Suroviny na těsto dejte do pekárny.",
+   "Zapněte program 1, střední kůrku a velikost 1250 g.",
+   "Rozinky, mandle nebo kandované ovoce přidejte, až pekárna pípne."
+  ],
+  "note": "Nastavení pekárny je naše. Původní recept má světlou kůrku a velikost velký.\n\nJde upéct i v troubě: těsto připravte na program Těsto, upleťte z něj cop a konce spojte. Nechte kynout asi 50 minut při 45 °C a pečte asi 45 minut na 170 °C v horkovzdušné troubě.",
+  "url": "https://www.moderninakup.cz/blog/mazanec-vanocka-domaci-pekarna/"
+ },
+ {
+  "id": "r-rohliky-nejjednodussi",
+  "title": "Rohlíky (nejjednodušší)",
+  "category": "Pečivo",
+  "tools": [
+   "Domácí pekárna",
+   "Trouba"
+  ],
+  "time": "50 minut",
+  "portions": 12,
+  "portionsLabel": "Kusy",
+  "machine": {
+   "program": "6, těsto"
+  },
+  "tags": [
+   "polohrubá mouka",
+   "hladká mouka",
+   "droždí",
+   "olej",
+   "vejce",
+   "mák",
+   "kmín"
+  ],
+  "ingredients": [
+   {
+    "group": "Těsto",
+    "items": [
+     "260 ml vlažné vody",
+     "2 lžíce rostlinného oleje",
+     "2 lžičky soli",
+     "300 g polohrubé mouky",
+     "200 g hladké mouky",
+     "1,5 lžičky droždí",
+     "1 lžička cukru"
+    ]
+   },
+   {
+    "group": "Na povrch",
+    "items": [
+     "vejce na potření",
+     "mák",
+     "hrubá sůl",
+     "kmín"
+    ]
+   }
+  ],
+  "steps": [
+   "Suroviny na těsto dejte do pekárny v uvedeném pořadí a zapněte program 6 (těsto).",
+   "Když je těsto lepivé nebo suché, přidejte mouku nebo vodu. Má být spíš pevnější.",
+   "Hotové těsto rozdělte asi na 12 dílů a nechte ještě 10 minut kynout.",
+   "Díly rozválejte na placičky, stočte do rohlíků a konce zašpičaťte.",
+   "Potřete rozšlehaným vejcem a posypte mákem nebo hrubou solí s kmínem.",
+   "Pečte v horkovzdušné troubě na 180 °C 20–25 minut."
+  ],
+  "note": "Těstem jde omotat i párek, nebo ho zapéct se slaninou a sýrem.",
+  "url": "https://www.recepty.cz/recept/nejjednodusi-rohliky-z-domaci-pekarny-17930"
+ },
+ {
+  "id": "r-rohliky-lepsi",
+  "title": "Rohlíky (lepší)",
+  "category": "Pečivo",
+  "tools": [
+   "Domácí pekárna",
+   "Trouba"
+  ],
+  "prep": "140 minut",
+  "cook": "10 minut",
+  "time": "150 minut",
+  "portions": 10,
+  "portionsLabel": "Kusy",
+  "machine": {
+   "program": "těsto"
+  },
+  "tags": [
+   "hladká mouka",
+   "sádlo",
+   "droždí",
+   "mléko",
+   "sladěnka",
+   "kmín",
+   "semínka"
+  ],
+  "ingredients": [
+   {
+    "group": "Těsto",
+    "items": [
+     "270 ml vody",
+     "70 g rozpuštěného vlažného sádla",
+     "480–490 g hladké mouky, nebo 470 g bez sladěnky",
+     "2 čajové lžičky soli",
+     "1 čajová lžička sladěnky nebo cukru",
+     "21 g čerstvého droždí nebo 7 g sušeného"
+    ]
+   },
+   {
+    "group": "Na povrch",
+    "items": [
+     "vlažné mléko",
+     "semínka",
+     "kmín",
+     "hrubozrnná sůl"
+    ]
+   }
+  ],
+  "steps": [
+   "Suroviny na těsto dejte do pekárny v uvedeném pořadí a zapněte program Těsto.",
+   "Z vykynutého těsta vytvarujte 10 rohlíků, bulek, pletýnek nebo uzlů.",
+   "Nechte je na plechu v teple kynout asi 15 minut.",
+   "Troubu předehřejte na 230 °C a na dno dejte kastrůlek s vodou, aby vznikla pára.",
+   "Rohlíky potřete vlažným mlékem a podle chuti posypte semínky, solí a kmínem.",
+   "Pečte 10–15 minut.",
+   "Upečené přendejte na mřížku a nechte vychladnout."
+  ],
+  "url": "https://www.toprecepty.cz/recept/17115-rohliky-jako-dech-uzasne/"
+ },
+ {
+  "id": "r-rohliky-zvladne-kazdy",
+  "title": "Rohlíky (zvládne každý)",
+  "category": "Pečivo",
+  "tools": [
+   "Domácí pekárna",
+   "Trouba"
+  ],
+  "portions": 15,
+  "portionsLabel": "Kusy",
+  "machine": {
+   "program": "těsto"
+  },
+  "tags": [
+   "hladká mouka",
+   "mléko",
+   "vejce",
+   "olej",
+   "droždí",
+   "semínka"
+  ],
+  "ingredients": [
+   {
+    "group": "Těsto",
+    "items": [
+     "250 ml mléka",
+     "špetka cukru",
+     "1 lžička soli",
+     "3 lžíce oleje",
+     "2 vejce",
+     "500 g hladké mouky",
+     "1,5 lžičky nebo necelá 1/2 čerstvého droždí"
+    ]
+   },
+   {
+    "group": "Na povrch",
+    "items": [
+     "vejce, žloutek, mléko nebo voda na potření",
+     "semínka nebo hrubá sůl"
+    ]
+   }
+  ],
+  "steps": [
+   "Suroviny na těsto dejte do pekárny a zapněte program Těsto.",
+   "Vykynuté těsto propracujte na vále a rozdělte asi na 15 bochánků. Nechte je asi 10 minut odpočinout.",
+   "Bochánky vyválejte na oválné placky, stočte do rohlíků a mírně uválejte.",
+   "Rohlíky položte na plech cípem dolů, aby se při pečení neotevřely, a nechte pod utěrkou kynout 30–40 minut.",
+   "Potřete vejcem, žloutkem, mlékem nebo vodou a podle chuti posypte semínky nebo hrubou solí.",
+   "Pečte v předehřáté troubě na 220 °C asi 10 minut, pak snižte na 170 °C a dopečte dozlatova.",
+   "Hotové hned přendejte z plechu na mřížku."
+  ],
+  "note": "Druhý způsob: těsto rozdělte asi na 4 díly, vyválejte z nich kruhy a nakrájejte na trojúhelníky. Horní cípy zahněte k sobě a motejte směrem ke špičce. Stejně se motají i plněné rohlíky.",
+  "url": "https://www.dama.cz/clanek/rohliky-z-domaci-pekarny-tenhle-recept-zvladne-kazdy"
+ },
+ {
+  "id": "r-pizza",
+  "title": "Pizza",
+  "category": "Hlavní jídla",
+  "tools": [
+   "Domácí pekárna",
+   "Trouba"
+  ],
+  "prep": "120 minut",
+  "cook": "10 minut",
+  "time": "130 minut",
+  "portions": 1,
+  "portionsLabel": "Plechy",
+  "machine": {
+   "program": "těsto"
+  },
+  "tags": [
+   "hladká mouka",
+   "olivový olej",
+   "droždí",
+   "sýr",
+   "šunka",
+   "rajčata",
+   "smetana"
+  ],
+  "ingredients": [
+   {
+    "group": "Těsto",
+    "items": [
+     "250 ml vody",
+     "5 lžic olivového oleje",
+     "2 lžičky soli",
+     "špetka cukru",
+     "500 g hladké mouky",
+     "1 lžička sušeného droždí"
+    ]
+   },
+   {
+    "group": "Na povrch",
+    "items": [
+     "rajčatový nebo smetanový základ",
+     "sýr",
+     "šunka",
+     "další suroviny podle chuti"
+    ]
+   }
+  ],
+  "steps": [
+   "Do pekárny dejte nejdřív tekuté suroviny, pak sypké a nakonec droždí. Zapněte program Těsto.",
+   "Hotové těsto vyválejte na plech s pečicím papírem, nebo ho rozdělte na kulaté pizzy.",
+   "Těsto obložte.",
+   "Troubu rozehřejte na 250 °C, horní a spodní ohřev. Pizzu dejte až do vyhřáté.",
+   "Pečte v dolní části trouby asi 7–10 minut dozlatova."
+  ],
+  "url": "https://www.toprecepty.cz/recept/5121-pizza-z-domaci-pekarny/"
+ },
+ {
+  "id": "r-kakaova-buchta",
+  "title": "Kakaová buchta",
+  "category": "Dezerty",
+  "tools": [
+   "Trouba",
+   "Robot"
+  ],
+  "time": "víc než 60 minut",
+  "cook": "45 minut",
+  "portions": 12,
+  "tags": [
+   "tvaroh",
+   "kakao",
+   "máslo",
+   "vejce",
+   "hladká mouka",
+   "hrubá mouka"
+  ],
+  "ingredients": [
+   {
+    "group": "Těsto",
+    "items": [
+     "250 g másla",
+     "2 žloutky",
+     "150 g moučkového cukru",
+     "400 g hladké mouky",
+     "1 kypřicí prášek",
+     "4 lžíce kakaa",
+     "sůl"
+    ]
+   },
+   {
+    "group": "Náplň",
+    "items": [
+     "750 g měkkého tvarohu v kostce",
+     "4 vejce",
+     "150 g moučkového cukru",
+     "1 vanilkový puding",
+     "špetka soli do sněhu"
+    ]
+   },
+   {
+    "group": "Na plech a posypání",
+    "items": [
+     "máslo na vymazání",
+     "hrubá mouka na vysypání",
+     "moučkový cukr na posypání"
+    ]
+   }
+  ],
+  "steps": [
+   "Máslo, 2 žloutky a 150 g cukru našlehejte v robotu. Přidejte suché suroviny a vypracujte hladké těsto.",
+   "Těsto zabalte do fólie a dejte na hodinu do mrazáku.",
+   "Na náplň oddělte bílky a se špetkou soli z nich ušlehejte tuhý sníh.",
+   "Žloutky vmíchejte do tvarohu, přidejte 150 g cukru a puding a po částech vmíchejte sníh.",
+   "Plech vymažte máslem a vysypte hrubou moukou.",
+   "Polovinu ztuhlého těsta nastrouhejte nahrubo rovnoměrně na plech. Rozetřete náplň a na ni nastrouhejte zbytek těsta.",
+   "Pečte 45 minut na 170 °C. Podávejte posypané moučkovým cukrem."
+  ],
+  "url": "https://www.albert.cz/recepty/strouhany-kakaovy-kolac-s-tvarohem/r/a81832"
+ },
+ {
+  "id": "r-kvaskovy-chleba",
+  "title": "Kváskový chleba",
+  "category": "Pečivo",
+  "tools": [
+   "Domácí pekárna"
+  ],
+  "time": "80 minut a 240 minut kynutí",
+  "portions": 1,
+  "portionsLabel": "Bochníky",
+  "machine": {
+   "program": "těsto, pak pečení",
+   "crust": "střední",
+   "size": "1250 g"
+  },
+  "tags": [
+   "kvásek",
+   "žitná mouka",
+   "pšeničná chlebová mouka",
+   "kmín"
+  ],
+  "ingredients": [
+   {
+    "group": "Těsto",
+    "items": [
+     "300 g vlažné vody",
+     "290 g kvásku",
+     "100 g žitné chlebové mouky",
+     "440 g pšeničné chlebové mouky",
+     "7 g soli",
+     "10 g kmínu"
+    ]
+   }
+  ],
+  "steps": [
+   "Do pekárny dejte nejdřív vodu a kvásek, potom mouky, sůl a kmín.",
+   "Zapněte program Těsto.",
+   "Po skončení vyndejte háky, těsto uhlaďte a nechte 240 minut kynout.",
+   "Zapněte program Pečení, velikost 1250 g a střední kůrku.",
+   "Hotový chleba položte na mřížku."
+  ],
+  "url": "https://www.eta.cz/tadyjedoma/recepty/kvaskovy-chleb/"
+ },
+ {
+  "id": "r-drobenkovy-kolac",
+  "title": "Drobenkový koláč",
+  "category": "Dezerty",
+  "tools": [
+   "Trouba"
+  ],
+  "time": "45 minut",
+  "tags": [
+   "tvaroh",
+   "hrušky",
+   "jablka",
+   "máslo",
+   "vejce",
+   "polohrubá mouka",
+   "citron"
+  ],
+  "ingredients": [
+   {
+    "group": "Drobenka",
+    "items": [
+     "150 g změklého másla",
+     "150 g moučkového cukru",
+     "1 vanilkový cukr",
+     "300 g polohrubé mouky"
+    ]
+   },
+   {
+    "group": "Náplň",
+    "items": [
+     "2–3 vejce podle velikosti",
+     "250 g měkkého tvarohu",
+     "3 lžíce cukru krupice",
+     "1 lžička citronové kůry (není nutná)",
+     "asi 2 hrušky nebo jablka"
+    ]
+   }
+  ],
+  "steps": [
+   "Z másla, mouky a obou cukrů udělejte drobenku.",
+   "Dvě třetiny drobenky nasypte do vymazané a vysypané formy o průměru 28 cm a pevně přitlačte, i do okrajů.",
+   "Tvaroh smíchejte se žloutky, cukrem a citronovou kůrou. Nakonec vmíchejte tuhý sníh z bílků.",
+   "Náplň rozetřete na těsto, poklaďte plátky oloupaných hrušek bez jádřinců a posypte zbytkem drobenky.",
+   "Pečte v předehřáté troubě na 180 °C dozlatova."
+  ],
+  "note": "Do drobenky jde přidat lžička skořice. Koláč je dobrý i teplý.",
+  "url": "https://www.recepty.cz/recept/bajecny-hruskovy-jablecny-kolac-s-tvarohem-151114"
+ },
+ {
+  "id": "r-mrizkovy-kolac",
+  "title": "Mřížkový koláč",
+  "category": "Dezerty",
+  "tools": [
+   "Trouba"
+  ],
+  "time": "60 minut",
+  "cook": "30 minut",
+  "tags": [
+   "jablka",
+   "máslo",
+   "vejce",
+   "hladká mouka",
+   "mléko",
+   "skořice",
+   "strouhanka"
+  ],
+  "ingredients": [
+   {
+    "group": "Těsto",
+    "items": [
+     "300 g hladké mouky",
+     "1/2 balíčku kypřicího prášku",
+     "40 g moučkového cukru",
+     "3 žloutky",
+     "200 g másla",
+     "3 lžíce mléka"
+    ]
+   },
+   {
+    "group": "Náplň",
+    "items": [
+     "1,5 kg jablek",
+     "2–4 lžíce cukru krupice",
+     "2 lžičky mleté skořice"
+    ]
+   },
+   {
+    "group": "Na formu",
+    "items": [
+     "strouhanka podle potřeby"
+    ]
+   }
+  ],
+  "steps": [
+   "Mouku s kypřicím práškem prosejte na vál a přidejte cukr. Do středu udělejte důlek a dejte do něj žloutky.",
+   "Přidejte změklé máslo nakrájené na plátky a mléko a rukama vypracujte těsto.",
+   "Větší část těsta rozválejte na kulatý plát a přeneste do formy vymazané a vysypané strouhankou.",
+   "Přečnívající okraje odřízněte, těsto propíchejte vidličkou a lehce posypte strouhankou.",
+   "Jablka oloupejte, nastrouhejte nahrubo, smíchejte s cukrem a skořicí a rozprostřete na těsto.",
+   "Ze zbylého těsta udělejte tenké pruhy a položte je křížem jako mřížku.",
+   "Pečte na 175 °C asi 30 minut, dokud okraje nezezlátnou.",
+   "Nechte vychladnout a teprve potom krájejte."
+  ],
+  "url": "https://www.vareni.cz/recepty/babiccin-jablecny-mrizkovy-kolac/"
+ }
+]
