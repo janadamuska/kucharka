@@ -612,5 +612,44 @@
    "Obalené maso vložte do hrnce a podlijte vodou.",
    "Zapněte hrnec na low na 9–10 hodin."
   ]
+ },
+ {
+  "id": "r-vajecny-liker",
+  "title": "Vaječný likér",
+  "category": "Nápoje",
+  "tools": [
+   "Sporák"
+  ],
+  "time": "60 minut",
+  "portions": 1,
+  "portionsLabel": "Litry (přibližně)",
+  "tags": [
+   "žloutky",
+   "mléko",
+   "smetana",
+   "kondenzované mléko",
+   "vanilka",
+   "tuzemák"
+  ],
+  "ingredients": [
+   "4 žloutky",
+   "25 g cukru krupice",
+   "250 ml mléka",
+   "250 ml smetany ke šlehání (min. 30% tuku)",
+   "1 plechovka kondenzovaného sladkého mléka (397 g)",
+   "1 vanilkový lusk",
+   "300 ml tuzemáku"
+  ],
+  "steps": [
+   "V hrnci vyšlehejte metličkou žloutky s cukrem do světlé pěny.",
+   "Přidejte mléko, smetanu, kondenzované mléko, semínka vyškrabaná z vanilkového lusku i samotný lusk.",
+   "Za stálého míchání zahřívejte na mírném plameni na 80–85 °C, dokud směs mírně nezhoustne. Nesmí se vařit, jinak se žloutky srazí.",
+   "Hrnec odstavte, postavte do dřezu se studenou vodou a míchejte, aby směs rychle vychladla.",
+   "Do vychladlé směsi postupně vmíchejte tuzemák. Průběžně ochutnávejte a množství upravte podle chuti.",
+   "Když je likér moc hustý, nařeďte ho mlékem nebo smetanou.",
+   "Přeceďte přes sítko do čistých lahví a dobře uzavřete."
+  ],
+  "note": "Upraveno podle nás: tuzemák místo rumu a bez tonka fazole.\n\nSkladujte v lednici do 4 °C a před naléváním protřepejte. Podle původního receptu vydrží nejvýš 8 týdnů, s menším množstvím alkoholu kratší dobu.",
+  "url": "https://www.madebykristina.cz/recepty/vajecny-liker/"
  }
 ]
