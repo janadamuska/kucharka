@@ -565,5 +565,52 @@
    "Hotové hranolky osolte."
   ],
   "note": "Když nejsou křupavé, pár minut přidejte. Větší množství potřebuje delší čas."
+ },
+ {
+  "id": "r-trhane-veprove",
+  "title": "Trhané vepřové",
+  "category": "Hlavní jídla",
+  "tools": [
+   "Pomalý hrnec"
+  ],
+  "cook": "9–10 hodin",
+  "tags": [
+   "vepřové maso",
+   "cibule",
+   "protlak",
+   "kečup",
+   "česnek",
+   "skořice"
+  ],
+  "ingredients": [
+   {
+    "group": "Do hrnce",
+    "items": [
+     "cca 700 g vepřového masa",
+     "1 cibule",
+     "cca 200 ml vody"
+    ]
+   },
+   {
+    "group": "Směs na potření a obalení masa",
+    "items": [
+     "1 lžice protlaku",
+     "2 lžice kečupu",
+     "1 lžice cukru",
+     "1 lžice sladké papriky",
+     "2 lžičky soli",
+     "trochu pepře",
+     "1 lžička sušeného česneku",
+     "1/2 lžičky skořice"
+    ]
+   }
+  ],
+  "steps": [
+   "Cibuli nakrájejte a dejte do hrnce.",
+   "Smíchejte všechny suroviny na směs.",
+   "Maso směsí potřete a obalte.",
+   "Obalené maso vložte do hrnce a podlijte vodou.",
+   "Zapněte hrnec na low na 9–10 hodin."
+  ]
  }
 ]
