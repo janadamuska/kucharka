@@ -73,6 +73,11 @@ header h1{background:var(--blue);padding:4px 12px 6px 0;margin-bottom:18px;width
 .head button{color:var(--act);padding-right:0}
 .ticks h3{font-size:17px;font-weight:700;color:var(--act);padding:16px 0 2px}
 #por{background:var(--field);border-radius:14px;padding:8px 14px;margin:20px 0;justify-content:space-between}
+#awake{display:flex;align-items:center;justify-content:space-between;gap:14px;border:1.5px solid var(--line);border-radius:14px;padding:10px 14px;min-height:60px;margin:-8px 0 24px;cursor:pointer}
+#awake small{display:block;color:var(--soft);font-size:15px}
+#aw{appearance:none;-webkit-appearance:none;flex:none;width:52px;min-height:32px;height:32px;padding:3px;border:0;border-radius:16px;background:light-dark(#7482ad,#53608a);cursor:pointer}
+#aw::before{content:'';display:block;width:26px;height:26px;border-radius:50%;background:#fff;transition:transform .15s}
+#aw:checked{background:#25783a}#aw:checked::before{transform:translateX(20px)}
 #por button{background:var(--blue);color:#fff;width:44px;padding:0;font-size:22px}#pn{font-size:20px;font-weight:700;min-width:2ch;text-align:center}
 .ticks{list-style:none;margin:8px 0 20px;padding:0}
 .ticks label{display:flex;gap:12px;padding:11px 0;border-bottom:1px solid var(--line);cursor:pointer;overflow-wrap:anywhere}
@@ -112,6 +117,7 @@ header h1{background:var(--blue);padding:4px 12px 6px 0;margin-bottom:18px;width
 <dl id="facts" class="facts"></dl>
 <div id="mach"><h2>Nastavení pekárny</h2><dl id="ms" class="facts"></dl></div>
 <div id="por" class="row"><span id="pl">Porce</span><div class="row"><button id="minus" aria-label="Méně">−</button><span id="pn" aria-live="polite"></span><button id="plus" aria-label="Více">+</button></div></div>
+<label id="awake"><span>Nevypínat displej<small id="an" role="status"></small></span><input type="checkbox" role="switch" id="aw" aria-label="Nevypínat displej" aria-describedby="an"></label>
 <div class="head"><h2>Suroviny</h2><button data-clear="i" hidden>Zrušit odškrtnutí</button></div><ul id="ri" class="ticks"></ul>
 <div class="head"><h2>Postup</h2><button data-clear="s" hidden>Začít znovu</button></div><ol id="rs" class="ticks"></ol>
 <div id="nbox"><h2>Poznámka</h2><p id="rn"></p></div>
@@ -146,7 +152,7 @@ const ap=n=>`<svg class="ap" viewBox="0 0 32 32" role="img" aria-label="${esc(n)
 const cat=n=>CATS.find(c=>c[0]===n)||CATS.at(-1);
 
 /* úložiště v telefonu */
-const FAV='kucharka.oblibene',TICK='kucharka.odskrtnute';
+const FAV='kucharka.oblibene',TICK='kucharka.odskrtnute',AWAKE='kucharka.displej';
 const read=k=>{try{return arr(JSON.parse(localStorage.getItem(k)))}catch(e){return []}};
 function store(k,v){try{localStorage.setItem(k,JSON.stringify(v));return true}catch(e){console.error(e);toast('Neuložilo se. Telefon nedovolil ukládání.');return false}}
 let recs=[],raw='',favs=read(FAV),loaded=false,filter='Vše',cur=null,por=0,ticks={},fT=[],fI=[],tt;
@@ -236,6 +242,29 @@ $('fav').onclick=()=>{const r=rec();if(!r)return;const v=isFav(r)?favs.filter(x=
 let fresh=false;
 const reload=()=>{if(fresh&&$('v-recipe').hidden){fresh=false;location.reload()}};
 
+/* displej zůstane zapnutý, jen dokud je otevřený recept; iOS zámek při odchodu z appky sám zruší */
+let lock=null,asking=false,want=false;
+try{want=localStorage.getItem(AWAKE)==='1'}catch(e){}
+const cooking=()=>want&&!document.hidden&&!$('v-recipe').hidden;
+function drawAwake(fail){
+  $('aw').checked=want;
+  $('an').textContent=!want?'Displej se vypíná jako obvykle.':lock?'Displej zůstane zapnutý, dokud je recept otevřený.':fail?'Teď to telefon nedovolil. Klepněte kamkoliv v receptu a zkusí se to znovu.':'';
+}
+async function awake(){
+  if(!cooking()){const l=lock;lock=null;drawAwake();l?.release().catch(()=>{});return}
+  if(lock||asking)return;
+  asking=true;let fail=false;
+  try{const l=await navigator.wakeLock.request('screen');lock=l;l.addEventListener('release',()=>{if(lock===l){lock=null;drawAwake(true)}})}
+  catch(e){console.error(e);fail=true}
+  asking=false;
+  if(!cooking())awake();else drawAwake(fail);
+}
+$('aw').onchange=()=>{
+  if($('aw').checked&&!('wakeLock' in navigator)){$('aw').checked=false;toast('Tento telefon to neumí. Je potřeba iOS 18.4 nebo novější.');return}
+  want=$('aw').checked;store(AWAKE,want?1:0);awake()};
+$('v-recipe').addEventListener('click',()=>{if(want&&!lock)awake()});
+document.addEventListener('visibilitychange',awake);
+
 /* navigace */
 function go(h){if(location.hash.slice(1)===h)route();else location.hash=h}
 function route(){
@@ -243,6 +272,7 @@ function route(){
   for(const x of ['list','recipe'])$('v-'+x).hidden=x!==v;
   if(v==='recipe'){if(cur!==h){cur=h;por=0}const r=rec();if(r&&!por)por=base(r);drawRec()}
   if(v==='list'){drawList();reload()}
+  awake();
 }
 addEventListener('hashchange',()=>{route();scrollTo(0,0)});
 document.addEventListener('click',e=>{const b=e.target.closest('[data-go]');if(b)go(b.dataset.go)});
