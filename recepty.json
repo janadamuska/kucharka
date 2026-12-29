@@ -651,5 +651,57 @@
   ],
   "note": "Upraveno podle nás: tuzemák místo rumu, vanilková pasta místo lusku a bez tonka fazole.\n\nSkladujte v lednici do 4 °C a před naléváním protřepejte. Podle původního receptu vydrží nejvýš 8 týdnů, s menším množstvím alkoholu kratší dobu.",
   "url": "https://www.madebykristina.cz/recepty/vajecny-liker/"
+ },
+ {
+  "id": "r-bolonska-omacka",
+  "title": "Boloňská omáčka",
+  "category": "Hlavní jídla",
+  "tools": [
+   "Sporák",
+   "Pomalý hrnec"
+  ],
+  "cook": "6 hodin v pomalém hrnci",
+  "tags": [
+   "mleté maso",
+   "cibule",
+   "mrkev",
+   "česnek",
+   "protlak",
+   "rajčata",
+   "olivový olej"
+  ],
+  "ingredients": [
+   {
+    "group": "Na pánev",
+    "items": [
+     "3 lžice olivového oleje",
+     "2 cibule",
+     "2 mrkve",
+     "400 g mletého masa",
+     "2 stroužky česneku",
+     "2 lžice protlaku"
+    ]
+   },
+   {
+    "group": "Do pomalého hrnce",
+    "items": [
+     "1 plechovka krájených rajčat",
+     "100–150 ml vody",
+     "1 lžice oregana",
+     "1 lžice sušené bazalky",
+     "bobkový list",
+     "sůl",
+     "pepř"
+    ]
+   }
+  ],
+  "steps": [
+   "Cibuli nakrájejte najemno, mrkev na kostičky a česnek na plátky.",
+   "Cibuli a mrkev poduste na pánvi na olivovém oleji.",
+   "Přidejte maso a česnek a duste, dokud maso nezhnědne.",
+   "Přidejte protlak.",
+   "Vše přendejte do pomalého hrnce a přidejte vodu, rajčata a koření.",
+   "Vařte na low 6 hodin."
+  ]
  }
 ]
