@@ -703,5 +703,56 @@
    "Vše přendejte do pomalého hrnce a přidejte vodu, rajčata a koření.",
    "Vařte na low 6 hodin."
   ]
+ },
+ {
+  "id": "r-bananovy-chlebicek",
+  "title": "Banánový chlebíček",
+  "category": "Dezerty",
+  "tools": [
+   "Trouba"
+  ],
+  "cook": "50–60 minut",
+  "tags": [
+   "banány",
+   "polohrubá mouka",
+   "vejce",
+   "máslo"
+  ],
+  "ingredients": [
+   {
+    "group": "Suchá směs",
+    "items": [
+     "225 g polohrubé mouky",
+     "1/2 sáčku kypřicího prášku do pečiva",
+     "1 sáček vanilkového cukru",
+     "1 špetka soli"
+    ]
+   },
+   {
+    "group": "Mokrá směs",
+    "items": [
+     "4 zralé banány",
+     "200 g cukru krupice, nejlépe třtinového",
+     "2 vejce",
+     "100 g rozpuštěného másla"
+    ]
+   },
+   {
+    "group": "Na formu",
+    "items": [
+     "máslo na vymazání"
+    ]
+   }
+  ],
+  "steps": [
+   "V míse smíchejte mouku, kypřicí prášek, vanilkový cukr a sůl.",
+   "V druhé míse rozmačkejte oloupané banány na kaši, třeba šťouchadlem na brambory.",
+   "Do banánů zašlehejte cukr a vejce.",
+   "Do mokré směsi zašlehejte suchou a nakonec vmíchejte rozpuštěné máslo.",
+   "Těsto přelijte do formy na chlebíček vymazané máslem.",
+   "Pečte v troubě předehřáté na 170 °C 50–60 minut."
+  ],
+  "note": "Upraveno podle nás.",
+  "url": "https://fresh.iprima.cz/recepty/banana-bread-jednoduchy-recept-na-bananovy-chlebicek-s-orechy-a-cokoladou"
  }
 ]
